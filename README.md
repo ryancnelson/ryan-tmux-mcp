@@ -22,6 +22,17 @@ pip install -e .
 }
 ```
 
+**Note:** If you installed in a virtual environment, use the full path to the executable:
+```json
+{
+  "mcpServers": {
+    "ryan-tmux": {
+      "command": "/path/to/your/project/venv/bin/ryan-tmux-mcp"
+    }
+  }
+}
+```
+
 ## Available Commands
 
 - `list-sessions` - List all tmux sessions
